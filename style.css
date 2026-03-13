@@ -1,0 +1,113 @@
+*{
+     border: 1px solid #000000; */
+     font-size: 30px;
+     letter-spacing: 2px;
+}
+html{
+    /* border: solid 1px #9ce0ff; */
+    /* background-color: antiquewhite; */
+   height: 100%; 
+   width: 100%;
+}
+body{
+     border: solid 1px #f1f1f1; 
+    background-color: white;
+    height: 100%; 
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    /* border: solid 1px #e5eb97; */
+    background-color: aqua;
+    width: 70%;
+    /* height: 500px; */
+    display: flex;
+}
+ .left{
+    /* border: solid 1px #ebce97; */
+    background-color: rgb(165, 248, 179);
+    width: 30%;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Roasted_coffee_beans.jpg/1280px-Roasted_coffee_beans.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.right{
+    /* border: solid 1px #ebce97; */
+    background-color: rgb(208, 165, 248);
+    width: 70%;
+}
+
+ul {
+    display: flex;
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    flex: 1;
+    text-align: center;
+}
+
+h1, h2, h3, p{
+    margin:10px 10px;
+    padding: 10px;
+}
+h1{
+    font-size: 40px;
+}
+.s_text{
+    /* border: solid 1px #ebce97; */
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+/* --- 按鈕互動樣式 --- */
+
+/* 預設隱藏 li 中的 p 標籤 (按鈕外的訊息) */
+li p {
+    display: none;
+    font-size: 16px;
+    padding: 10px;
+}
+
+/* 將 li 中的連結設為區塊，並移除底線、繼承顏色 */
+li a {
+    text-decoration: none;
+    display: block;
+    color: inherit;
+}
+
+/* 設定 h3 按鈕樣式 */
+li a h3 {
+    background-color: #6F4E37; /* 咖啡色 */
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* 滑鼠移到整個 li 項目時的變化 */
+li:hover p {
+    display: block; /* 顯示 p 標籤內容 */
+}
+
+li:hover a h1,
+li:hover a h3 {
+    animation: shake 0.4s; /* 觸發抖動動畫 */
+}
+
+/* 定義左右抖動的動畫 */
+@keyframes shake {
+  10%, 90% { transform: translateX(-4px); }
+  20%, 80% { transform: translateX(4px); }
+  30%, 50%, 70% { transform: translateX(-4px); }
+  40%, 60% { transform: translateX(4px); }
+}
+
+li a h1 {
+    background-color: #ff92fa; /* 粉紅色 */
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
